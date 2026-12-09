@@ -1,0 +1,18 @@
+[project]
+name = "lcov-trace-check"
+version = "0.1.0"
+description = "Check one saved LCOV tracefile for summary counts, section shape, and bad records."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["lcov", "coverage", "tracefile", "cli", "summary", "offline"]
+dependencies = []
+
+[project.scripts]
+lcov-trace-check = "lcov_trace_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/lcov-trace-check"
+Issues = "https://github.com/bde-labs/lcov-trace-check/issues"
+
+[tool.setuptools]
+packages = ["lcov_trace_check"]

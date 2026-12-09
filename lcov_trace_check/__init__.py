@@ -1,0 +1,1 @@
+"""Check saved LCOV tracefiles."""
